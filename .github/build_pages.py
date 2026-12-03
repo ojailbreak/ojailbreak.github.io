@@ -36,6 +36,8 @@ def build(output: Path) -> None:
     )
     shutil.copytree(root / "assets", output / "assets")
     shutil.copyfile(root / "ojailbreak-installer.exe", output / "ojailbreak-installer.exe")
+    verification_file = "googleb60abffd68576550.html"
+    shutil.copyfile(root / verification_file, output / verification_file)
     (output / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
